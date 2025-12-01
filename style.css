@@ -52,7 +52,7 @@ a{
 }
 
 a:hover{
-    color: red;
+    color: rgb(164, 7, 7);
     text-decoration:wavy;
     text-decoration-color: red;
 }
@@ -178,6 +178,7 @@ a:hover{
     object-fit: cover; /* Ensures the image covers the container without distortion */
     overflow: hidden; /* Prevents overflow outside the circle */
     border: 3px solid rgb(164, 7, 7); /* Adds an outline with a specific color and thickness */
+    box-shadow: 0 0 15px rgba(164, 7, 7, 0.6);
 }
 
 
@@ -425,63 +426,68 @@ a:hover{
     font-size: 1.2rem;
 }
 
-#projects {
-  padding: 2rem;
-  text-align: center;
-}
-
+#projects { 
+  padding: 2rem; 
+  text-align: center; 
+} 
 #projects h1.title {
-  font-size: 3rem;
-  margin-bottom: 2rem;
-}
+   font-size: 3rem; 
+   margin-bottom: 2rem;
+   } 
 
-.project-container {
-  display: flex;
-  justify-content: center;
-}
+   .project-container {
+     display: flex; 
+     justify-content: center;
+       gap: 2rem;
+     } 
 
-.project-card {
-  background-color: white;  /* White background */
-  border: 2px solid black;  /* Black border */
+  .project-card {
+  background-color: white;      
+  border: 2px solid black;      
   border-radius: 10px;
   padding: 1.5rem;
   width: 300px;
-  box-shadow: none;  /* Remove shadow for a flat look */
+  box-shadow: none;             
+  }
+  .project-card:hover {
+  transform: translateY(-10px);      /* Lift upward */
+  box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.15); /* Soft shadow */
 }
 
 .project-card h3 {
   font-size: 1.5rem;
-  color: black;  /* Black text color */
+  color: black;                 /* Black text color */
 }
 
 .project-card p {
   font-size: 1rem;
-  color: black;  /* Black text color */
+  color: black;                 /* Black text color */
   margin: 1rem 0;
 }
 
 .project-links .btn {
-  background-color: white;  /* White background for the button */
-  color: black;  /* Black text color */
+  background-color: white;      /* White background for the button */
+  color: black;                 /* Black text color */
   padding: 0.5rem 1.5rem;
-  border: 2px solid black;  /* Black border */
+  border: 2px solid black;      /* Black border */
   border-radius: 5px;
   text-decoration: none;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .project-links .btn:hover {
-  background-color: black;  /* Black background on hover */
-  color: white;  /* White text on hover */
+  background-color: black;      /* Black background on hover */
+  color: white;                 /* White text on hover */
 }
 
 .project-image {
-  width: 100%;  /* Full width of the container */
-  height: auto;  /* Maintain aspect ratio */
-  border-radius: 8px;  /* Rounded corners */
-  object-fit: cover;  /* Ensures the image covers the area without distortion */
-  margin-bottom: 1rem;  /* Space below the image */
+  width: 100%;                  /* Full width of the container */
+  height: auto;                 /* Maintain aspect ratio */
+  border-radius: 8px;           /* Rounded corners */
+  object-fit: cover;            /* Ensures the image covers without distortion */
+  margin-bottom: 1rem;          /* Space below the image */
 }
+
 
 
 .tech-stack {
@@ -505,34 +511,86 @@ a:hover{
 }
 
 #contact {
-  padding: 50px 20px 20px;
+  padding: 60px 20px;
   text-align: center;
 }
 
 .contact-container {
-  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  margin-top: 30px;
 }
 
-.contact-info a {
+/* Contact row style */
+.contact-link {
   display: flex;
   align-items: center;
-  justify-content: center;
+  gap: 12px;
   text-decoration: none;
-  color: #000;
-  margin-bottom: 15px;
-  transition: color 0.3s ease; /* Smooth color transition */
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: black;
+  position: relative;
+  transition: color 0.3s ease;
 }
 
-.contact-info a:hover {
-  color: #0073e6; /* Change text color on hover */
-  padding: 5px;
-  border-radius: 5px; /* Rounded corners for a smoother look */
+/* Animated underline */
+.contact-link::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #0073e6;
+  transition: width 0.3s ease;
 }
 
-/* No hover effect on the icons */
-.contact-info img {
-  width: 25px;
-  margin-right: 10px;
+.contact-link:hover::after {
+  width: 100%;
+}
+
+.contact-link:hover {
+  color: #0073e6;
+}
+
+/* Icon Styling + Animated Gradient */
+.contact-link img {
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  border-radius: 50%;
+  filter: invert(1);
+  background: linear-gradient(45deg, #0d47a1, #0288d1, #8e24aa, #d81b60);
+  background-size: 400% 400%;
+  transition: transform 0.3s ease;
+  animation: iconIdle 8s ease infinite;
+}
+
+/* Hover animation */
+.contact-link:hover img {
+  transform: scale(1.2);
+  animation: iconHover 1.5s linear infinite;
+}
+.animated-icon {
+  font-size: 60px;
+  animation: colorChange 3s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+
+/* Keyframes for smooth color movement */
+@keyframes iconIdle {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes iconHover {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
 }
 
 footer {

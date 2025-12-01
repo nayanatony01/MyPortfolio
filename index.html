@@ -32,6 +32,7 @@
         <div class="menu-links">
             <li><a href="#about" onclick="toggleMenu()">About</a></li>
             <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+             <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
             <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
             <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
         </div>
@@ -39,7 +40,7 @@
     </nav>
     <section id="profile">
         <div class="section__pic-container">
-            <img id="profile-pic" src="./assets/Nayana Tony.jpg" alt="Nayana Tony profile picture">
+            <img id="profile-pic" src="./assets/Nayana Tony.jpeg" alt="Nayana Tony profile picture">
         </div>
         <div class="section__text">
                 <p class="section__text__p1">Hello, I'm</p>
@@ -47,7 +48,7 @@
                 <div class="btn-container">
                     <button
                       class="btn btn-color-2"
-                      onclick="window.open('./assets/NAYANA TONY (2).pdf')"
+                      onclick="window.open('./assets/resume.pdf')"
                     >
                       Download CV
                     </button>
@@ -74,8 +75,7 @@
         <p class="section__text__p1">Get To Know More</p>
         <h1 class="title">About Me</h1>
         <p>
-            Welcome to my corner of the web! I’m Nayana, a passionate young engineering student dedicated to solving real-world problems through innovative technology. With a strong foundation in critical thinking and a commitment to excellence, I thrive on tackling challenges that push the boundaries of what's possible. My journey is fueled by a desire to make a positive impact, whether through collaborative projects or individual endeavors. Join me as I explore the exciting intersection of engineering and creativity!
-        </p>
+Welcome to my corner of the web — a space where passion meets purpose and ideas transform into impact. I’m Nayana Tony, a Computer Science and Engineering graduate driven by creativity, determination, and a commitment to using technology as a tool for meaningful change. My journey has been shaped by curiosity, resilience, and the belief that every challenge is an opportunity to grow, innovate, and make a difference. I strive to push boundaries, think beyond the ordinary, and inspire others through dedication and purpose-driven work that reflects excellence and vision. Join me as I explore the exciting intersection of engineering and creativity, and discover how imagination and innovation can change the world. 🚀        </p>
     </section>
 
     <section id="education">
@@ -113,10 +113,26 @@
       </div>
   </section>
 
-    <section id="experience">
+    <section id="skills">
         <p class="section__text__p1">Explore My</p>
         <h1 class="title">Skills</h1>
         <div class="experience-icons">
+          <div class="icon">
+                <img src="./assets/csharp.png" alt="C#">
+                <p>C#</p>
+            </div>
+            <div class="icon">
+                <img src="./assets/asp.jpeg" alt="ASP.NET">
+                <p>ASP.NET</p>
+            </div>
+            <div class="icon">
+                <img src="./assets/MVC-Logo.jpg" alt="MVC">
+                <p>MVC</p>
+            </div>
+            <div class="icon">
+                <img src="./assets/net-framework.jpg" alt="Core">
+                <p>.NET Core</p>
+            </div>
             <div class="icon">
                 <img src="./assets/html.png" alt="HTML">
                 <p>HTML</p>
@@ -142,43 +158,68 @@
             <p class="section__text__p1">Browse My Recent</p>
             <h1 class="title">Projects</h1>
             <div class="project-container">
+  
                 <div class="project-card">
-                    <img src="./assets/Screenshot (19).png" alt="Project Image" class="project-image">
-                    <h3>Meet My Helper</h3>
-                    <p>MeetMyHelper is a platform for easily finding, booking, and managing caregiving services..</p>
+                    <img src="./assets/babycare.png" alt="Project Image" class="project-image">
+                    <h3>BabyCare</h3>
+                    <p> An e-commerce website tailored for baby products including clothing, gift sets, and accessories...</p>
                     <div class="tech-stack">
-                        <span>React</span>
-                        <span>Firebase</span>
+                        <span>ASP.NET</span>
+                        <span>MSSQL</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/nayanatony01/Meet-my-helper" class="btn">See Work</a>
+                        <a href="https://github.com/nayanatony01/Babycare.git" class="btn">See Work</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="./assets/jobsearch.png" alt="Project Image" class="project-image">
+                    <h3>Job Search</h3>
+                    <p>A web-based job search platform that connects job seekers with companies by enabling organizations to post
+ job openings and allowing users  apply for relevant positions.</p>
+                    <div class="tech-stack">
+                        <span>ASP.NET MVC</span>
+                        <span>MSSQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/nayanatony01/ProjMVC.git" class="btn">See Work</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="./assets/bloodconnect.png" alt="Project Image" class="project-image">
+                    <h3>BloodConnect</h3>
+                    <p>BloodConnect is a web-based blood donation management system designed to seamlessly connect blood donors with receivers in need.</p>
+                    <div class="tech-stack">
+                        <span>ASP.NET Core</span>
+                        <span>MSSQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/nayanatony01/BloodDonation.git" class="btn">See Work</a>
                     </div>
                 </div>
             </div>
         </section> 
-        <section id="contact">
-            <p class="section__text__p1">Get in Touch</p>
-            <h1 class="title">Contact Me</h1>
-            <div class="contact-container">
-              <div class="contact-info">
-                <div class="email-item">
-                  <a href="mailto:nayanatony91@gmail.com">
-                    <img src="./assets/email.png" alt="Email Icon"> nayanatony91@gmail.com
-                  </a>
-                </div>
-                <div class="linkedin-item">
-                  <a href="https://www.linkedin.com/in/nayana-tony-b80a20279/" target="_blank">
-                    <img src="./assets/linkedin.png" alt="LinkedIn Icon"> linkedin.com/in/nayana-tony-b80a20279/
-                  </a>
-                </div>
-                <div class="github-item">
-                  <a href="https://github.com/nayanatony01" target="_blank">
-                    <img src="./assets/github.png" alt="GitHub Icon"> github.com/nayanatony01
-                  </a>
-                </div>
-              </div>
-            </div>
-          </section>
+<section id="contact">
+  <p class="section__text__p1">Get in Touch</p>
+  <h1 class="title">Contact Me</h1>
+
+  <div class="contact-container">
+    <a href="mailto:nayanatony91@gmail.com" class="contact-link">
+      <img src="./assets/email.png" alt="Email Icon">
+      <span>nayanatony91@gmail.com</span>
+    </a>
+
+    <a href="https://www.linkedin.com/in/nayana-tony-b80a20279/" target="_blank" class="contact-link">
+      <img src="./assets/linkedin.png" alt="LinkedIn Icon">
+      <span>linkedin.com/in/nayana-tony-b80a20279/</span>
+    </a>
+
+    <a href="https://github.com/nayanatony01" target="_blank" class="contact-link">
+      <img src="./assets/github.png" alt="GitHub Icon">
+      <span>github.com/nayanatony01</span>
+    </a>
+  </div>
+</section>
+
           <footer>
             <p>Copyright &#169; 2024  Nayana Tony. All Rights Reserved.</p>
           </footer>              
